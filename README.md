@@ -1,57 +1,70 @@
-<h1 align="center">Hi there, I'm Bedirhan! 👋</h1>
-
-<div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=20&pause=1500&color=2196F3&center=true&vCenter=true&width=600&lines=Building+intelligent+backend+systems;mobile+applications,+and+autonomous+robotics;driving+innovation+in+student+communities." alt="Typing SVG" />
-  </a>
-</div>
-
-<p align="center">
-  Building intelligent backend systems, mobile applications, and autonomous robotics while driving innovation in student communities.
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img src="assets/hero-light.svg" width="100%" alt="Bedirhan Şakalar, computer engineering student and software developer. Three drones fly in formation along a chart route marked Backend, Mobile, AI models, Embedded and Robotics.">
+</picture>
 </p>
 
-<br>
+I'm a third-year Computer Engineering student at Fırat University in Elazığ, Türkiye. I build backends, mobile apps and AI products end to end, and I'm currently working on embedded systems while going deeper into robotics and autonomous systems.
 
-### 🚀 About Me
+I'm responsible for software and automation in the Gelidonya Team, and I founded and lead Gİ-TEK, a developer and technology community. I also hold an amateur drone (UAV) pilot license.
 
-- 🔭 Building intelligent backend systems, mobile applications, and autonomous robotics while driving innovation in student communities.
-- 🌱 I’m currently diving deeper into **ROS (Robot Operating System)**, **Mesh Networking**, and **AI Fine-tuning**.
-- 🛸 Exploring UAV technologies as an officially licensed **İHA-1 Pilot**.
-- 📫 How to reach me: **[bedirhansakalar1@gmail.com](mailto:bedirhansakalar1@gmail.com)**
+**[LinkedIn](https://www.linkedin.com/in/bedirhan-%C5%9Fakalar-726604324/)** &nbsp;·&nbsp; **[bedirhansakalar1@gmail.com](mailto:bedirhansakalar1@gmail.com)**
 
----
+## Selected projects
 
-### 💻 Technologies & Tools
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/afet-mash-dark.svg"><img src="assets/afet-mash-light.svg" width="270" alt="Afet Mash: a message hops between phones and finds a new path when one drops out."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/embedded-llm-dark.svg"><img src="assets/embedded-llm-light.svg" width="270" alt="Embedded LLM: a satellite keeps generating tokens after it loses contact with the ground."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ros-robot-dark.svg"><img src="assets/ros-robot-light.svg" width="270" alt="ROS robot: a robot scans the room with lidar while following a planned path."></picture>
+</p>
 
-<div align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,py,js,react,flutter,nodejs,spring,firebase,mongodb,ros,git,github,vscode&perline=6" alt="My Skills" />
-  </a>
-</div>
+- **Afet Mash** (2025) is a disaster coordination app. Phones talk directly to each other over a mesh network, so messages still get through without cellular coverage or internet.
+- **Embedded LLM for Spacecraft** is a project for the International Astronautical Congress (IAC). It aims to run a large language model onboard a spacecraft.
+- **Robotic device software** (2026) is control software written in ROS, with simulation and testing in Gazebo.
 
-<br>
+### More work
 
-### 📈 GitHub Analytics
+| Project | What it is | Year |
+| :-- | :-- | :-- |
+| **Halden AI** | Health and counseling platform with a custom-trained model for psychology and dietetics | 2025 |
+| **TinyTitans** | Backend, database and in-game economy for a Roblox roleplay server, now in pre-launch | Since 2026 |
+| **Tabuu Plus** | Mobile game in final testing and beta | Since 2025 |
+| **Sosyal Kampüs** | Real-time social network for university students, built with Firebase and Expo | 2025 |
+| **All Travels** | Hotel, bus and flight price comparison with ride-sharing (educational project) | 2026 |
+| **Gelidonya search platform** | One search across national and international ventures and competitions | 2026 |
+| **Client and community websites** | Parla Garden, Matterra Seramik, Ata Gemüse Burger (Germany), Bimat Software, Gİ-TEK, BesaX Systems | 2025–2026 |
+| **Jarvis** | Personal AI assistant for day-to-day tasks | |
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=bedirhansakalar&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" width="48%" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bedirhansakalar&layout=compact&theme=tokyonight&hide_border=true" width="48%" alt="Top Languages" />
-  <br><br>
-  <img src="https://streak-stats.demolab.com/?user=bedirhansakalar&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
+Most of this code is in private repositories.
 
----
+## Teams, research and ventures
 
-### 🐍 Contribution Graph
+| Role | Where | When |
+| :-- | :-- | :-- |
+| Member in charge of software and automation | Gelidonya Team, preparing for TEKNOFEST's HSS, İDA and Swarm UAV competitions | Since 2026 |
+| Founder and president | Gİ-TEK, developer and technology community | Since 2025 |
+| Project developer | TÜBİTAK 2209: cybersecurity for inter-satellite communication, and detection of violent and abusive content on social media | Since 2024 |
+| Volunteer | T3 Foundation | Since 2024 |
+| Founder | BesaX Systems, websites and business automation | |
+| Applicant | TÜBİTAK BiGG with GreenBeyan, which measures carbon footprint under the EU's CBAM rules and generates savings plans | |
+| Former team captain | Mergen SİHA Team, TEKNOFEST | |
+| Team member | Viavita Team, TEKNOFEST, AI in healthcare | |
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/bedirhansakalar/bedirhansakalar/output/github-contribution-grid-snake.svg" alt="Snake Animation" />
-</div>
+## Recognition
 
-<br>
+- **TEKNOFEST** semi-finalist, 2025
+- **Turkcell "Technologies of Tomorrow"** semi-finalist, 2025
+- **UK Scholarship Program** recipient, for a school–family communication app I developed
 
-<div align="center">
-  <a href="https://linkedin.com/in/bedirhan-şakalar-726604324">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-</div>
+## Tools I work with
+
+| Area | Tools |
+| :-- | :-- |
+| Web and mobile | React, React Native, Expo, Flutter, Node.js |
+| Data and backend | Firebase, MongoDB, database design, Resend email automation |
+| AI | Model training, fine-tuning, embedded LLMs, chatbots |
+| Robotics and hardware | ROS, Gazebo, mesh networking, digital logic design, breadboard circuits |
+| Games | Roblox Studio |
+| Languages | Java (basic) |
+| Workflow | Git, GitHub, VS Code, IntelliJ IDEA, Cursor, Codex, Antigravity |
